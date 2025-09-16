@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Weather App — HTML/CSS/JS</title>
+  <meta name="description" content="Responsive modern weather app using pure HTML, CSS and JavaScript" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="app__bg" id="bg"></div>
+    <div class="app__overlay"></div>
+
+    <div class="app__content">
+
+      <div class="card main">
+
+        <div class="search-row" role="search" aria-label="Search weather">
+          <div class="input" style="min-width:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden style="opacity:0.9">
+              <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></circle>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search city or postcode" aria-label="City name" />
+          </div>
+          <button class="btn" id="searchBtn" title="Search (Enter also works)">Search</button>
+          <button class="btn secondary" id="locBtn" title="Use my current location">Use my location</button>
+        </div>
+
+        <div id="status" style="margin-top:14px; display:flex; align-items:center; gap:8px; color: #dfeeff; font-size:14px;"></div>
+
+        <div id="weatherCard" style="margin-top:8px;">
+          <div class="main-info">
+            <div>
+              <div style="display:flex;gap:8px;align-items:center">
+                <div style="font-size:18px;font-weight:700" id="cityLabel">—</div>
+                <div class="muted" id="timeLabel">—</div>
+              </div>
+
+              <div style="display:flex;align-items:center;margin-top:10px;">
+                <div class="temp" id="temp">--°C</div>
+
+                <div class="meta" style="margin-left:12px;">
+                  <div id="desc">—</div>
+                  <div class="muted" id="feels">—</div>
+                  <div class="muted" id="coords">—</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="weather-icon" id="iconWrap" aria-hidden>
+              <img id="iconImg" src="" alt="" width="72" height="72" style="display:block" />
+            </div>
+          </div>
+
+          <div class="extras" aria-hidden>
+            <div class="extra">
+              <div class="label">Humidity</div>
+              <div class="value" id="hum">--%</div>
+            </div>
+            <div class="extra">
+              <div class="label">Wind</div>
+              <div class="value" id="wind">-- m/s</div>
+            </div>
+            <div class="extra">
+              <div class="label">Pressure</div>
+              <div class="value" id="press">-- hPa</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <aside class="side">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="font-weight:700">Forecast (3-hour blocks)</div>
+            <div class="muted" id="forecastSource">OpenWeatherMap</div>
+          </div>
+          <div class="forecast-list" id="forecastList" tabindex="0" aria-label="Short forecast"></div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:700;margin-bottom:8px">Sun & Times</div>
+          <div class="muted" id="sunInfo">—</div>
+        </div>
+
+        <div class="card footer">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>Modern Weather • Pure JS</div>
+            <div class="muted">Built with 💙</div>
+          </div>
+          <div style="margin-top:8px;font-size:13px;color:rgba(255,255,255,0.7)">
+            Tip: Press Enter after typing the city name.
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <script src="app.js">
+  </script>
+</body>
+</html>

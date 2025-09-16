@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake MS-Word</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="ribbon">
+            <div class="tab home-tab active" onclick="toToggleHomeBTN()">Home</div>
+        </div>
+        <div class="toolbar">
+            <h3>text styles</h3>
+            <button id="uppercaseBtn" onclick="toUppercaseText()">Uppercase</button>
+            <button id="lowercaseBtn" onclick="toLowercaseText()">Lowercase</button>
+            <button id="capitallized" onclick="toCapitallizedText()">capitallized</button>
+            <button id="underLineText" onclick="toUnderLineText()">underline</button>
+            <button id="ItalicText" onclick="toItalicText()">Italic</button>
+            <button id="BoldText" onclick="toBoldText()">Bold</button>
+            <h3>text align</h3>
+            <button id="underLineText" onclick="toLeftAlign()">left</button>
+            <button id="underLineText" onclick="toCenterAlign()">center</button>
+            <button id="underLineText" onclick="toRightAlign()">right</button>
+            <h3>Text Colour</h3>
+            <input type="color" id="colorPicker" oninput="toTextColor(this.value)">
+            <h3>Background Colour</h3>
+            <input type="color" id="colorPicker" oninput="toBgColor(this.value)">
+        </div>
+        <div class="editor" spellcheck="false" id="editor" contenteditable="true">
+            Type your text here...
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

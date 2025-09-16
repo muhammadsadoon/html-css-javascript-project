@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breath Natureal - Home</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+
+<body class="bg-black">
+    <div class="loader">
+        <div class="corners">
+            <div class="corner corner--1"></div>
+            <div class="corner corner--2"></div>
+            <div class="corner corner--3"></div>
+            <div class="corner corner--4"></div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <nav class="navbar d-flex align-items-center justify-content-between p-3">
+            <div style="height: 80px; width:70px">
+                <a class="navbar-brand overflow-hidden" href="#">
+                    <img src="./img/logo.svg" alt="Logo" width="300" height="200"
+                        style="position: relative; left: -80px;top:5px;" class="d-inline-block align-text-top">
+                </a>
+            </div>
+            <nav class="nav d-none d-md-flex">
+                <a class="nav-link text-white active" aria-current="page" href="#">Home</a>
+                <a class="nav-link text-white" href="#">Plants Types</a>
+                <a class="nav-link text-white" href="#">More</a>
+                <a class="nav-link text-white">Contact</a>
+                <a class="nav-link text-white"><img src="./img/svg/search icon.svg" alt=""></a>
+            </nav>
+            <div class="d-block d-md-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+                aria-controls="offcanvasRight">
+                <img src="./img/svg/nav-icon.svg" alt="">
+            </div>
+        </nav>
+        <div class="offcanvas offcanvas-end bg-transparent text-white" tabindex="-1" id="offcanvasRight"
+            aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <nav class="nav d-block">
+                    <a class="nav-link text-white active" aria-current="page" href="#">Home</a>
+                    <a class="nav-link text-white" href="#">Plants Types</a>
+                    <a class="nav-link text-white" href="#">More</a>
+                    <a class="nav-link text-white">Contact</a>
+                    <a class="nav-link text-white"><img src="./img/svg/search icon.svg" alt=""></a>
+                </nav>
+            </div>
+        </div>
+        <section
+            class="mh-100 row row-cols-1 align-items-center justify-content-center row-cols-md-2 text-white p-2 p-md-5">
+            <div class="col">
+                <h1 class="display-4 fw-semibold">Breath Natureal</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus necessitatibus sed suscipit laborum
+                    optio, fuga incidunt blanditiis, eligendi et excepturi nisi? Cupiditate vero quos soluta sed culpa
+                    aspernatur provident iste.</p>
+                <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+
+            </div>
+            <div class="col d-flex justify-content-center py-3">
+                <div class="glassCard">
+                    <div class="sliderImg overflow-hidden">
+                        <img src="./img/section-1-img-p.png" alt="">
+                        <img src="./img/plant-1.png" alt="">
+                        <img src="./img/plant-2.png" alt="">
+                        <img src="./img/plant-3.png" alt="">
+                    </div>
+                    <div class="slider d-flex align-items-center justify-content-start overflow-hidden">
+                        <div class="content p-3">
+                            <p class="my-2">Trandly House Plant</p>
+                            <h4 class="d-flex align-items-center justify-content-between my-2"><span>Calathea
+                                    plant</span><span onclick="slide()"><i class="bi bi-chevron-right fs-6"></i></span>
+                            </h4>
+                            <button class="py-1 px-3 bg-transparent border-1 border text-white rounded-1">Buy
+                                Now</button>
+                        </div>
+                        <div class="content p-3">
+                            <p class="my-2">Trandly House Plant</p>
+                            <h4 class="d-flex align-items-center justify-content-between my-2"><span>Calathea
+                                    plant</span><span onclick="slide()"><i class="bi bi-chevron-right fs-6"></i></span>
+                            </h4>
+                            <button class="py-1 px-3 bg-transparent border-1 border text-white rounded-1">Buy
+                                Now</button>
+                        </div>
+                        <div class="content p-3">
+                            <p class="my-2">Trandly House Plant</p>
+                            <h4 class="d-flex align-items-center justify-content-between my-2"><span>Calathea
+                                    plant</span><span onclick="slide()"><i class="bi bi-chevron-right fs-6"></i></span>
+                            </h4>
+                            <button class="py-1 px-3 bg-transparent border-1 border text-white rounded-1">Buy
+                                Now</button>
+                        </div>
+                        <div class="content p-3">
+                            <p class="my-2">Trandly House Plant</p>
+                            <h4 class="d-flex align-items-center justify-content-between my-2"><span>Calathea
+                                    plant</span><span onclick="slide()"><i class="bi bi-chevron-right fs-6"></i></span>
+                            </h4>
+                            <button class="py-1 px-3 bg-transparent border-1 border text-white rounded-1">Buy
+                                Now</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="mh-100 text-white p-2 p-md-5">
+            <div class="heading my-4 w-100 text-center">
+                <h2>Our Trendy plants</h2>
+            </div>
+            <div class="row p-2 row-cols-1 mb-2 row-cols-md-2 glassCard m-0" style="min-height:60vh;">
+                <div class="col d-flex justify-content-center position-relative">
+                    <img src="./img/plant-2.png" style="width: 270px;" alt="">
+                </div>
+                <div class="col d-flex align-items-start justify-content-center flex-column">
+                    <h1>For Small Decs Ai Plat</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, ipsum. Eum adipisci est iste nobis
+                        voluptates? Ratione quasi quae facere inventore itaque distinctio, numquam blanditiis possimus
+                        voluptates labore corrupti optio.</p>
+                    <h3>Rs, 599/-</h3>
+                    <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                </div>
+            </div>
+            <div class="row p-2 row-cols-1 row-cols-md-2 flex-column-reverse flex-md-row glassCard m-0"
+                style="min-height:60vh;">
+                <div class="col d-flex align-items-end justify-content-center flex-column">
+                    <h1>For Small Decs Ai Plat</h1>
+                    <p class="text-end">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, ipsum. Eum adipisci
+                        est iste nobis
+                        voluptates? Ratione quasi quae facere inventore itaque distinctio, numquam blanditiis possimus
+                        voluptates labore corrupti optio.</p>
+                    <h3>Rs, 599/-</h3>
+                    <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                </div>
+                <div class="col d-flex justify-content-center">
+                    <img src="./img/plant-1.png" style="width: 270px;" alt="">
+                </div>
+            </div>
+        </section>
+    </div>
+    <section class="min-vh-100 w-100 p-2 p-md-4 text-white" style="background: #1b2316;">
+        <div class="heading my-4 w-100 text-center">
+            <h2>Our Trendy plants</h2>
+        </div>
+        <div class="row gap-md-0 gap-2 justify-content-center me-0 row-cols-md-3 row-cols-1 p-2 mb-2">
+            <div class="col mx-auto">
+                <div class="card bg-grayish">
+                    <img src="./img/section-1-img-p.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card bg-grayish">
+                    <img src="./img/plant-2.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card bg-grayish">
+                    <img src="./img/plant-3.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row gap-md-0 gap-2 justify-content-center me-0 row-cols-md-3 row-cols-1 p-2">
+            <div class="col mx-auto">
+                <div class="card bg-grayish">
+                    <img src="./img/plant-4.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card bg-grayish">
+                    <img src="./img/plant-5.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card bg-grayish">
+                    <img src="./img/plant-6.png" class="card-img-top mx-auto" style="width:240px;" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Plant house friendly</h5>
+                        <p class="card-text text-white">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.</p>
+                        <button class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="min-vh-100 p-2 p-md-5 text-white" style="background: #1b2316;">
+        <div class="heading my-4 w-100 text-center">
+            <h2>Customer Review</h2>
+        </div>
+        <div class="row row-cols-1 me-0 justify-content-center gap-2 gap-md-0 row-cols-md-3 p-2 p-md-5">
+            <div class="col">
+                <div class="card border-0 border-bottom border-success shadow-sm bg-grayish text-white"
+                    style="border-radius: 20px !important;">
+                    <div class="card-body p-4 p-xxl-5">
+                        <figure>
+                            <img class="img-fluid rounded rounded-circle mb-4 border border-5" loading="lazy"
+                                src="./img/avatar-1.png" height="250px" width="250px" alt="Mark Smith">
+                            <figcaption>
+                                <blockquote class="bsb-blockquote-icon mb-4">We were looking for a company that
+                                    could
+                                    help us develop a new website that was both visually appealing and
+                                    user-friendly. We
+                                    are so happy with the results, and we would highly recommend them to anyone
+                                    looking
+                                    for a new website.</blockquote>
+                                <h4 class="mb-2">Mark Smith</h4>
+                                <h5 class="fs-6 text-secondary mb-0">Marketing Specialist</h5>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card border-0 border-bottom border-success shadow-sm bg-grayish text-white"
+                    style="border-radius: 20px !important;">
+                    <div class="card-body p-4 p-xxl-5 ">
+                        <figure>
+                            <img class="img-fluid rounded rounded-circle mb-4 border border-5" height="250px" width="250px" loading="lazy"
+                                src="./img/avatar-2.png" alt="Mark Smith">
+                            <figcaption>
+                                <blockquote class="bsb-blockquote-icon mb-4">We were looking for a company that
+                                    could
+                                    help us develop a new website that was both visually appealing and
+                                    user-friendly. We
+                                    are so happy with the results, and we would highly recommend them to anyone
+                                    looking
+                                    for a new website.</blockquote>
+                                <h4 class="mb-2">Mark Smith</h4>
+                                <h5 class="fs-6 text-secondary mb-0">Marketing Specialist</h5>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card border-0 border-bottom border-success shadow-sm bg-grayish text-white"
+                    style="border-radius: 20px !important;">
+                    <div class="card-body p-4 p-xxl-5">
+                        <figure>
+                            <img class="img-fluid rounded rounded-circle mb-4 border border-5" height="250px" width="250px" loading="lazy"
+                                src="./img/avatar-3.png" alt="Mark Smith">
+                            <figcaption>
+                                <blockquote class="bsb-blockquote-icon mb-4">We were looking for a company that
+                                    could
+                                    help us develop a new website that was both visually appealing and
+                                    user-friendly. We
+                                    are so happy with the results, and we would highly recommend them to anyone
+                                    looking
+                                    for a new website.</blockquote>
+                                <h4 class="mb-2">Mark Smith</h4>
+                                <h5 class="fs-6 text-secondary mb-0">Marketing Specialist</h5>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="min-vh-100 p-2 p-md-5 text-white" style="background: #1b2316;">
+        <div class="heading my-4 w-100 text-center">
+            <h2>Our Bests</h2>
+            <div class="glassCard2 mt-5">
+                <div class="row row-cols-1 row-cols-md-2 me-0 p-3 p-md-5">
+                    <div class="col" style="height:300px;width:minmax(300px,100%);">
+                        <div class="sliderBar position-relative h-100 w-100">
+                            <img src="./img/section-1-img-p.png" class="h-100 w-100 position-absolute start-0"
+                                title="plant image">
+                            <img src="./img/plant-2.png" class="h-100 w-100 position-absolute start-0"
+                                title="plant image">
+                            <img src="./img/plant-3.png" class="h-100 w-100 position-absolute start-0"
+                                title="plant image">
+                            <img src="./img/plant-4.png" class="h-100 w-100 position-absolute start-0"
+                                title="plant image">
+                        </div>
+                    </div>
+                    <div
+                        class="col d-flex flex-column text-start align-items-start gap-2 justify-content-center overflow-hidden sliderContentBar">
+                        <div class="content2">
+                            <h1>We Have Small And Best O2 Plants Collection’s</h1>
+                            <p class="w-75">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere temporibus
+                                totam ut?</p>
+                            <p class="w-75">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere temporibus
+                                totam ut?</p>
+                            <div class="btn-section d-flex align-items-center justify-content-between w-75">
+                                <button
+                                    class="py-2 px-4 bg-transparent border-1 border text-white rounded-1">Explore</button>
+                                <div class="status d-flex align-items-center justify-content-center gap-2"
+                                    width="100px"> <span class="live-status">0/4</span><i
+                                        class="bi bi-chevron-right fs-6"  onclick="slideBar()"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center d-flex mx-auto gap-1 align-items-center justify-content-center">
+                            <div onclick="slideBar(0)" class="dote bg-white" style="height:10px;width:20px;border-radius:20px;"></div>
+                            <div onclick="slideBar(1)" class="dote bg-white" style="height:10px;width:10px;border-radius:20px;"></div>
+                            <div onclick="slideBar(2)" class="dote bg-white" style="height:10px;width:10px;border-radius:20px;"></div>
+                            <div onclick="slideBar(3)" class="dote bg-white" style="height:10px;width:10px;border-radius:20px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="text-white" style="background: #34422b;">
+        <footer class=" text-center text-md-start">
+            <div class="container p-4">
+                <div class="row">
+                    <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">Footer Content</h5>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste atque ea quis
+                            molestias. Fugiat pariatur maxime quis culpa corporis vitae repudiandae
+                            aliquam voluptatem veniam, est atque cumque eum delectus sint!
+                        </p>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">House friendly</h5>
+
+                        <ul class="list-unstyled mb-0">
+                            <li>
+                                <a href="#!" class="nav-link">Home</a>
+                            </li>
+                            <li>
+                                <a href="#!" class="nav-link">Types Plant</a>
+                            </li>
+                            <li>
+                                <a href="#!" class="nav-link">More</a>
+                            </li>
+                            <li>
+                                <a href="#!" class="nav-link">contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase">for search</h5>
+                        <div class="input-group bg-transparent input-group-sm mb-3">
+                            <span class="input-group-text" id="inputGroup-sizing-sm"><i class="bi bi-search"></i></span>
+                            <input type="text" class="form-control" aria-label="Sizing example input"
+                                aria-describedby="inputGroup-sizing-sm">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

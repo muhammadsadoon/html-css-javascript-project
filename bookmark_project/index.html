@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./assets/img/icon.png" type="image/x-icon">
+    <title>bookmark App</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><img src="./assets/img/icon.png" alt="">Bookmark</h1>
+        <div class="box">
+            <input type="text" id="userInput"/>
+            <div class="btns">
+                <button onclick="getImage(userInput.value)">Add Now</button>
+                <button onclick="clearData()">clear</button>
+            </div>
+            <p id="errorPara" style="margin: 10px 0px; text-align: center;color: red;"></p>
+            <div class="display">
+                <ul>
+                    
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>

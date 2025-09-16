@@ -1,0 +1,144 @@
+.container-fluid {
+    min-height: 200vh;
+    background-image: url("./img/nagy-arnold-X_IvVDuHvDQ-unsplash\ 1.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+:root{
+    --glass-color : rgba(255, 255, 255, 0.233);
+}
+.card{
+    border-radius: 100px 100px 20px 20px !important;
+}
+.bg-grayish{
+    background-color: rgba(128, 128, 128, 0.233);
+    backdrop-filter: blur(2px);
+}
+.loader{
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999999;
+    background: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-close {
+    color: white !important;
+}
+
+.glassCard {
+    min-width: 300px;
+    min-height: 300px;
+    background-color: rgba(83, 82, 82, 0.142);
+    backdrop-filter: blur(2px);
+    border: 2px solid var(--glass-color);
+    border-radius: 15px;
+    position: relative;
+}
+.glassCard2 {
+    min-width: 300px;
+    min-height: 300px;
+    background-color: rgba(83, 82, 82, 0.142);
+    backdrop-filter: blur(2px);
+    border: 2px solid var(--glass-color);
+    border-radius: 15px;
+    position: relative;
+}
+
+.sliderImg {
+    position: relative;
+    height: 200px;
+    width: 100%;
+    top: -80px;
+    margin: 0px auto;
+}
+
+ .sliderImg img {
+    position: absolute;
+    height: 250px;
+    width: 250px;
+    animation: moveUp ease 1s;
+}
+
+.slider {
+    margin: 0px auto;
+    margin-top: -70px;
+    width: 100%;
+}
+
+.glassCard .content {
+    flex-basis: 100%;
+    transition: all ease 1s;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+.heading h2{
+    display: inline;
+    padding: 10px 20px;
+    border-radius: 20px;
+    position: relative;
+}
+.heading h2::before{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    content: "";
+    height: 80%;
+    width: 50px;
+    border-radius: 0px 0px 0px 20px;
+    border-left: 8px solid var(--glass-color);
+    border-bottom: 8px solid var(--glass-color);
+}
+.heading h2::after{
+    position: absolute;
+    top: 0;
+    right: 0;
+    content: "";
+    height: 80%;
+    width: 50px;
+    border-radius: 0px 20px 0px 0px;
+    border-top: 8px solid var(--glass-color);
+    border-right: 8px solid var(--glass-color);
+}
+.sliderContentBar .content2{
+    animation:moveLeft ease 1s;
+}
+.sliderBar{
+    overflow: hidden;
+}
+.sliderBar img{
+    transform: translateY(0%);
+    animation:moveUpImg ease 1s;
+}
+@keyframes moveUpImg {
+    from{
+        transform: translateY(100%);
+    }
+}
+@keyframes moveLeft {
+    from{
+        transform: translateX(100%);
+    }
+}
+@keyframes moveUp {
+    from{
+        transform: translateY(100%);
+    }
+}
+@keyframes moveDown {
+    to{
+        transform: translate(100%);
+    }
+}
+@media (max-width : 720px) {
+    .glassCard{
+        width: 100%;
+        margin: 50px;
+    }
+}

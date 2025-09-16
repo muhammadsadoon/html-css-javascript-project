@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Todo App - SMIT </title>
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        height: 100vh;
+        width: 100vw;
+        background: #dadada;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .box{
+        height: 400px;
+        background-color: #ffffff;
+        min-width: 300px;
+        width: 60vw;
+        padding: 20px;
+        /* overflow: hidden; */
+        border-radius: 10px;
+        box-shadow: 10px 10px 10px 5px rgba(0, 0, 0, 0.384);
+    }
+    .box input{
+        width: 70%;
+        height: 30px;
+        margin: 10px 0px;
+        padding: 4px 10px;
+    }
+    .box ol{
+        height: 270px;
+        margin: 10px;
+        list-style: none;
+        overflow-y: auto;
+    }
+    .box ol li{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin: 10px 0px;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+    .box ol li input{
+        width:100px;
+        height: max-content;
+        background-color: transparent;
+        border: none;
+    }
+    .box ol li button{
+        padding: 4px 8px;
+    }
+    .box ol li input:focus{
+        outline: none;
+    }
+
+    .box input+button{
+        height: 30px;
+        width: 30%;
+    }
+    .box .list ol li span:nth-child(2) {
+        display: flex;
+        gap: 5px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>Todo App</h1>
+            <input type="text" id="inputBox"/><button onclick="addItems()">Add</button>
+            <div class="list" id="list">
+                <ol type="1">
+                    
+                </ol>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dice game</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+
+    .container {
+        min-height: 100vh;
+        width: 100%;
+        background: #dddddd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .dice_data {
+        min-width: 300px;
+        width: 50vw;
+        background: #fff;
+        height: 50vh;
+        overflow-y: auto;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+    }
+
+    .dice_data ul {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        gap: 5px;
+    }
+
+    .dice_data ul li {
+        width: 100%;
+        height: 60px;
+        border: 2px solid gray;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        border-radius: 20px;
+    }
+
+    ul li img {
+        height: 30px;
+        width: 30px;
+    }
+
+    button {
+        height: 40px;
+        width: 100px;
+        background-color: #fff;
+        cursor: pointer;
+        border-radius: 10px;
+        border: 2px solid gray;
+    }
+
+    button:hover {
+        transform: scale(0.9);
+    }
+
+    .dice_img {
+        height: 60px;
+        width: 60px;
+        border-radius: 10px;
+        animation: dice 0.5s linear 2;
+        background: url(./img/six.png) center / cover #fff;
+        
+    }
+    
+    .dice_img img {
+        width: 100%;
+        height: 100%;
+    }
+    @keyframes dice {
+        0% {
+            transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+        }
+
+        25% {
+            transform: rotateX(200deg) rotateY(100deg) rotateZ(100deg);
+            background: url(./img/one.png) center / cover #fff;
+        }
+
+        50% {
+            transform: rotateX(300deg) rotateY(100deg) rotateZ(200deg);
+            background: url(./img/two.png) center / cover #fff;
+        }
+
+        50% {
+            transform: rotateX(100deg) rotateY(200deg) rotateZ(300deg);
+            background: url(./img/four.png) center / cover #fff;
+        }
+
+        100% {
+            transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+            background: url(./img/six.png) center / cover #fff;
+        }
+
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h1 style="font-size: 40px;">Dice Game</h1>
+        <div class="dice_img" id="dice_animate">
+        </div>
+        <div class="btn">
+            <button onclick="dice()">click</button>
+        </div>
+        <div class="dice_data">
+            <ul id="list">
+            </ul>
+        </div>
+    </div>
+    <script>
+        var dice_animation = document.getElementById("dice_animate");
+        var ul = document.getElementById("list")
+        function dice() {
+            dice_animation.style.animation = "none";
+            dice_animation.offsetHeight;
+            dice_animation.style.animation = "dice 0.5s linear 2";
+            diceNUmber = Math.floor((Math.random() * 5) + 1)
+            var str = "";
+            if (diceNUmber == 1) {
+                str = "one";
+            } else if (diceNUmber == 2) {
+                str = "two"
+            } else if (diceNUmber == 3) {
+                str = "three"
+            } else if (diceNUmber == 4) {
+                str = "four"
+            } else if (diceNUmber == 5) {
+                str = "five"
+            } else {
+                str = "six"
+            }
+            dice_animation.style.background = "url('./img/"+str+".png') center / cover #fff"
+            ul.innerHTML += "<li><span>" + diceNUmber + "</span><span><img src='./img/" + str + ".png'></span></li>"
+        }
+
+    </script>
+</body>
+
+</html>
